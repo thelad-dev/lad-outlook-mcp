@@ -597,3 +597,7 @@ per InputRequired-Runde) genau einmal gefragt und genau einmal gesendet wird.
 
 Technik: Python ≥ 3.11, MCP-SDK 2.3 (`MCPServer`, Bestätigung über `Resolve`/`Elicit`),
 MSAL, httpx. Alle Abhängigkeiten exakt gepinnt in `pyproject.toml`.
+
+## License
+
+Copyright 2026 thelad-dev. Licensed under the Apache License 2.0, see [LICENSE](LICENSE).

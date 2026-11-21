@@ -3,6 +3,7 @@ name = "lad-outlook-mcp"
 version = "0.1.0"
 description = "Schlanker MCP-Server für Outlook / Microsoft 365 (Mails lesen, suchen, Entwürfe, senden, Anhänge) über Microsoft Graph"
 readme = "README.md"
+license = "Apache-2.0"
 requires-python = ">=3.11"
 # Bewusst exakt gepinnt: keine ungeprüften Updates von Abhängigkeiten.
 dependencies = [
