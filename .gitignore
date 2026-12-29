@@ -14,3 +14,7 @@ config.env
 token_cache.json
 outbox/
 downloads/
+
+# Persönliche Ergänzungen zu den Projektregeln
+CLAUDE.local.md
+.cursor/rules/.local/
